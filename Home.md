@@ -1,4 +1,4 @@
 ## Currently failing test cases
 
 failed tests: 
-ap_bss_add_out_of_memory ap_multi_bss ap_wpa2_gtk_initial_rsc_tkip p2p_autogo_pref_chan_not_in_regulatory
+ap_bss_add_out_of_memory ap_multi_bss sae_anti_clogging_during_attack p2p_autogo_pref_chan_not_in_regulatory tnc_ttls_errors eap_tls_session_resumption grpform_ext_listen
